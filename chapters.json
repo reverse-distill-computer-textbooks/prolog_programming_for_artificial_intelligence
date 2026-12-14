@@ -1,0 +1,92 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. An Overview of Prolog",
+    "part": "Part I · The Prolog language"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Syntax and Meaning of Prolog Programs",
+    "part": "Part I · The Prolog language"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Lists, Operators, Arithmetic",
+    "part": "Part I · The Prolog language"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Using Structures: Example Programs",
+    "part": "Part I · The Prolog language"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Controlling Backtracking",
+    "part": "Part I · The Prolog language"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Input and Output",
+    "part": "Part I · The Prolog language"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. More Built-in Procedures",
+    "part": "Part I · The Prolog language"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Programming Style and Technique",
+    "part": "Part I · The Prolog language"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Operations on Data Structures",
+    "part": "Part II · Prolog in artificial intelligence"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Advanced Tree Representations",
+    "part": "Part II · Prolog in artificial intelligence"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Basic Problem-Solving Strategies",
+    "part": "Part II · Prolog in artificial intelligence"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Best-First Heuristic Search",
+    "part": "Part II · Prolog in artificial intelligence"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Problem Reduction and AND/OR Graphs",
+    "part": "Part II · Prolog in artificial intelligence"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Expert Systems",
+    "part": "Part II · Prolog in artificial intelligence"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Game Playing",
+    "part": "Part II · Prolog in artificial intelligence"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Pattern-Directed Programming",
+    "part": "Part II · Prolog in artificial intelligence"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Review practice",
+    "part": "Review"
+  }
+]
